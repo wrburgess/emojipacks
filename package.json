@@ -39,13 +39,13 @@
     "co-prompt": "^1.0.0",
     "commander": "^2.8.1",
     "debug": "^2.2.0",
-    "js-yaml": "^3.3.1",
+    "js-yaml": "^5.2.0",
     "request": "^2.60.0",
     "thunkify-wrap": "^1.0.4",
     "valid-url": "^1.0.9"
   },
   "devDependencies": {
-    "grunt": "^0.4.3",
+    "grunt": "^1.6.2",
     "grunt-yaml-validator": "^0.7.3",
     "grunt-cli": "^0.1.13"
   },
